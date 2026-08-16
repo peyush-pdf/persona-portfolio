@@ -1,7 +1,8 @@
 <template>
   <video muted loop class="screen MenuNewGame">
     <script name="uni">
-      this.screenName = "MenuNewGame";
+      this.screenName = "hi lol 
+";
       this.sceneB = "assets/MenuNewGame4.mp4"
       this.translateMap = {
         "AwaitButton": this.parentElement.find(".MenuNewGameT-1"),
